@@ -1,0 +1,13 @@
+2
+id1
+modelo1
+descripción
+proveedor
+123G
+5
+id2
+modelo2
+descripción2
+proveedor2
+126G
+7

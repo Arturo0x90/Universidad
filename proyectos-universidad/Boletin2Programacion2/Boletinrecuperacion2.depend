@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1719700840 source:c:\users\a00m\desktop\boletin3 prog\boletinrecuperacion2\main.c
+	"gestionador.h"
+
+1719702261 source:c:\users\a00m\desktop\boletin3 prog\boletinrecuperacion2\pila.c
+	"pila.h"
+
+1719699484 c:\users\a00m\desktop\boletin3 prog\boletinrecuperacion2\pila.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1719773109 source:c:\users\a00m\desktop\boletin3 prog\boletinrecuperacion2\gestionador.c
+	"pila.h"
+	"gestionador.h"
+
+1719700774 c:\users\a00m\desktop\boletin3 prog\boletinrecuperacion2\definiciones.h
+
+1719700834 c:\users\a00m\desktop\boletin3 prog\boletinrecuperacion2\gestionador.h
+	"pila.h"
+
